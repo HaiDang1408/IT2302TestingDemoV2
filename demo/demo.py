@@ -6,6 +6,9 @@ def is_prime(n):
 
     for i in range(2, math.isqrt(n)):
         if n%2==0:
-            return false
+            return False
 
     return True
+
+if __name__ == '__main__':
+    print(is_prime(7))
