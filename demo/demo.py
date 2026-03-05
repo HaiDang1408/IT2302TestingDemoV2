@@ -4,7 +4,7 @@ def is_prime(n):
     if n<2:
         raise ValueError('Invalid input!')
 
-    for i in range(3, math.isqrt(n) + 5):
+    for i in range(2, math.isqrt(n)):
         if n%2==0:
             return False
 
